@@ -1,0 +1,13 @@
+{
+  "n_files": 104,
+  "total_gb": 934.9,
+  "est_total_rows_m": 3314.4,
+  "n_fields": [
+    113
+  ],
+  "first_vintage": "2000Q1",
+  "last_vintage": "2025Q4",
+  "first_period": "200001",
+  "last_period": "202512",
+  "runtime_s": 8.8
+}

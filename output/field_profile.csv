@@ -1,0 +1,114 @@
+pos,column,name,dtype,in_sf,missing_pct,n_distinct,parse_fail,min,mean,std,max,example
+1,reference_pool_id,Reference Pool ID,str,False,100.0,0,0,,,,,
+2,loan_id,Loan Identifier,str,True,0.0,>20000,0,,,,,100007365142
+3,report_period,Monthly Reporting Period,date_mmyyyy,True,0.0,312,0,200001.0,,,202512.0,012000
+4,channel,Channel,str,True,0.0,3,0,,,,,R
+5,seller_name,Seller Name,str,True,0.0013174262516779396,193,0,,,,,"Jpmorgan Chase Bank, Na"
+6,servicer_name,Servicer Name,str,True,4.068976697697883,181,0,,,,,"Jpmorgan Chase Bank, Na"
+7,master_servicer,Master Servicer,str,False,100.0,0,0,,,,,
+8,orig_rate,Original Interest Rate,float,True,0.0,3235,0,1.625,5.212301790191168,1.41656193668605,11.0,8.000
+9,curr_rate,Current Interest Rate,float,True,1.4104267863334268,3239,0,1.625,5.170210486859257,1.424232486189282,11.0,8.000
+10,orig_upb,Original UPB,float,True,0.0,1227,0,6000.0,209033.3702036485,137856.18229992167,2180000.0,75000.00
+11,upb_at_issuance,UPB at Issuance,float,False,100.0,0,0,,,,,
+12,curr_upb,Current Actual UPB,float,True,0.0,>20000,0,0.0,171273.44401869978,142475.99784754962,2180000.0,0.00
+13,orig_term,Original Loan Term,int,True,0.0,196,0,60.0,317.4012022815708,76.41624747710705,360.0,360
+14,orig_date,Origination Date,date_mmyyyy,True,0.0,322,0,199901.0,,,202510.0,121999
+15,first_payment_date,First Payment Date,date_mmyyyy,True,0.0,323,0,199902.0,,,202512.0,022000
+16,loan_age,Loan Age,int,True,1.4120125771919279,324,0,-1.0,42.09228836171688,41.87414669283597,322.0,0
+17,rem_months_legal_maturity,Remaining Months to Legal Maturity,int,True,1.4218444805146355,486,0,0.0,277.881438031372,90.90670239439432,485.0,360
+18,rem_months_maturity,Remaining Months To Maturity,int,True,3.2889302405315375,395,0,0.0,268.6959068003271,94.34755219847332,480.0,359
+19,maturity_date,Maturity Date,date_mmyyyy,True,1.4218444805146355,692,0,200210.0,,,206601.0,012030
+20,oltv,Original Loan to Value Ratio (LTV),int,True,0.0,95,0,3.0,71.87288097171734,17.905679549220245,97.0,79
+21,ocltv,Original Combined Loan to Value Ratio (CLTV),int,True,1.295034071529821,112,0,3.0,72.53285177446972,17.995205386406255,139.0,95
+22,num_borrowers,Number of Borrowers,int,True,0.01328811416815897,8,0,1.0,1.5258524565477243,0.5200945554609705,8.0,1
+23,dti,Debt-To-Income (DTI),int,True,1.3475074844245858,65,0,0.0,34.579777461957086,11.094700404256267,64.0,62
+24,borrower_credit_score,Borrower Credit Score at Origination,int,True,0.37182729501447276,379,0,364.0,743.6241124690341,53.44141189362417,842.0,763
+25,coborrower_credit_score,Co-Borrower Credit Score at Origination,int,True,52.90524407618676,353,0,387.0,751.5994032224434,50.9252475519964,840.0,731
+26,first_time_buyer,First Time Home Buyer Indicator,str,True,0.050363091213836295,2,0,,,,,N
+27,loan_purpose,Loan Purpose,str,True,0.0,4,0,,,,,R
+28,property_type,Property Type,str,True,0.0,5,0,,,,,SF
+29,num_units,Number of Units,int,True,0.0,4,0,1.0,1.0363551906411341,0.24678736089508566,4.0,1
+30,occupancy,Occupancy Status,str,True,0.0,3,0,,,,,P
+31,state,Property State,str,True,0.0,54,0,,,,,PA
+32,msa,Metropolitan Statistical Area (MSA) or Metropolitan Statistical Division Area (MSDA),str,True,0.0,461,0,,,,,00000
+33,zip3,Zip Code Short,str,True,0.0002642984764168706,905,0,,,,,173
+34,mi_pct,Mortgage Insurance Percentage,float,True,76.35096674486785,29,0,5.0,24.615570425764467,6.9596485064893585,50.0,25.00
+35,amort_type,Amortization Type,str,True,0.0,1,0,,,,,FRM
+36,ppmt_penalty,Prepayment Penalty Indicator,str,True,0.011303842529829234,1,0,,,,,N
+37,io_indicator,Interest Only Loan Indicator,str,True,11.371185781620254,1,0,,,,,N
+38,io_first_pi_date,Interest Only First Principal And Interest Payment Date,date_mmyyyy,True,100.0,0,0,,,,,
+39,months_to_amortization,Months to Amortization,int,True,100.0,0,0,,,,,
+40,dlq_status,Current Loan Delinquency Status,str,True,0.0,101,0,,,,,00
+41,payment_history,Loan Payment History,str,True,65.33272108252427,>20000,0,,,,,000000000000000000000000000000000000000000000000
+42,mod_flag,Modification Flag,str,True,1.4106422912449665,2,0,,,,,N
+43,mi_cancel_flag,Mortgage Insurance Cancellation Indicator,str,False,100.0,0,0,,,,,
+44,zb_code,Zero Balance Code,str,True,98.58798742280807,7,0,,,,,01
+45,zb_date,Zero Balance Effective Date,date_mmyyyy,True,98.58798742280807,311,0,200002.0,,,202512.0,042003
+46,upb_at_removal,UPB at the Time of Removal,float,True,98.58804841476417,>20000,0,0.0,183273.40048585014,131264.23943616857,1465790.64,72564.61
+47,repurchase_date,Repurchase Date,date_mmyyyy,False,100.0,0,0,,,,,
+48,sched_principal,Scheduled Principal Current,float,False,100.0,0,0,,,,,
+49,total_principal,Total Principal Current,float,True,66.46196275286299,>20000,0,-437554.51,3500.0675508483973,31263.475697733546,1465790.64,179.07
+50,unsched_principal,Unscheduled Principal Current,float,False,100.0,0,0,,,,,
+51,last_paid_installment_date,Last Paid Installment Date,date_mmyyyy,True,99.9730578199271,307,0,200001.0,,,202510.0,022003
+52,foreclosure_date,Foreclosure Date,date_mmyyyy,True,99.97304155540547,302,0,200009.0,,,202512.0,122003
+53,disposition_date,Disposition Date,date_mmyyyy,True,99.97327332483864,294,0,200102.0,,,202511.0,052004
+54,foreclosure_costs,Foreclosure Costs,float,True,99.9736921362705,6342,0,0.0,5894.800088098914,7165.679427976431,135738.44,4738.24
+55,preservation_costs,Property Preservation and Repair Costs,float,True,99.9760342273846,4082,0,0.0,5804.88003562945,14365.492280807643,481032.67,2795.00
+56,asset_recovery_costs,Asset Recovery Costs,float,True,99.97911228810226,1234,0,0.0,1050.5580085653105,1528.7127088801842,47100.0,700.95
+57,misc_holding_costs,Miscellaneous Holding Expenses and Credits,float,True,99.9746436107856,5829,0,-47269.4,1891.7267607440674,4769.992706956096,86001.78,-435.56
+58,holding_taxes,Associated Taxes for Holding Property,float,True,99.97516814160804,5622,0,0.0,5403.810984116589,8463.30188354347,140449.32,2216.02
+59,net_sales_proceeds,Net Sales Proceeds,float,True,99.97382631857391,6336,0,0.0,114488.40998291125,87967.231096685,1281303.18,103200.05
+60,credit_enhancement_proceeds,Credit Enhancement Proceeds,float,True,99.9807265418736,1815,0,0.0,16440.668995780594,29970.767269882257,478565.23,31018.78
+61,repurchase_make_whole_proceeds,Repurchase Make Whole Proceeds,float,True,99.98304017007484,426,0,0.0,11895.510973387678,44546.91127277337,627698.6,56102.07
+62,other_foreclosure_proceeds,Other Foreclosure Proceeds,float,True,99.9788845847995,3496,0,0.0,4294.574816098594,15675.36191690936,377802.92,1100.00
+63,non_interest_bearing_upb,Modification-Related Non-Interest Bearing UPB,float,True,98.1761575368553,1769,0,0.0,8829.792367989834,25055.768690200974,255571.64,0.00
+64,principal_forgiveness,Principal Forgiveness Amount,float,True,98.87737798996292,1,0,0.0,0.0,0.0,0.0,0.00
+65,original_list_start_date,Original List Start Date,date_mmyyyy,False,100.0,0,0,,,,,
+66,original_list_price,Original List Price,float,False,100.0,0,0,,,,,
+67,current_list_start_date,Current List Start Date,date_mmyyyy,False,100.0,0,0,,,,,
+68,current_list_price,Current List Price,float,False,100.0,0,0,,,,,
+69,borrower_credit_score_at_issuance,Borrower Credit Score At Issuance,int,False,100.0,0,0,,,,,
+70,co_borrower_credit_score_at_issuance,Co-Borrower Credit Score At Issuance,int,False,100.0,0,0,,,,,
+71,borrower_credit_score_current,Borrower Credit Score Current,int,False,100.0,0,0,,,,,
+72,co_borrower_credit_score_current,Co-Borrower Credit Score Current,int,False,100.0,0,0,,,,,
+73,mi_type,Mortgage Insurance Type,str,True,76.35095454647663,3,0,,,,,1
+74,servicing_activity,Servicing Activity Indicator,str,True,1.4120125771919279,2,0,,,,,N
+75,current_period_modification_loss_amount,Current Period Modification Loss Amount,float,False,100.0,0,0,,,,,
+76,cumulative_modification_loss_amount,Cumulative Modification Loss Amount,float,False,100.0,0,0,,,,,
+77,current_period_credit_event_net_gain_or_loss,Current Period Credit Event Net Gain or Loss,float,False,100.0,0,0,,,,,
+78,cum_credit_event_net_loss,Cumulative Credit Event Net Gain or Loss,float,False,100.0,0,0,,,,,
+79,special_program,Special Eligibility Program,str,True,0.0,4,0,,,,,7
+80,foreclosure_writeoff,Foreclosure Principal Write-off Amount,float,True,98.87712182374732,8,0,0.0,6.822376427645445,622.8755221704522,111296.51,0.00
+81,relocation_flag,Relocation Mortgage Indicator,str,True,0.0,2,0,,,,,N
+82,zero_balance_code_change_date,Zero Balance Code Change Date,date_mmyyyy,False,100.0,0,0,,,,,
+83,loan_holdback_indicator,Loan Holdback Indicator,str,False,100.0,0,0,,,,,
+84,loan_holdback_effective_date,Loan Holdback Effective Date,date_mmyyyy,False,100.0,0,0,,,,,
+85,delinquent_accrued_interest,Delinquent Accrued Interest,float,False,100.0,0,0,,,,,
+86,valuation_method,Property Valuation Method,str,True,68.64021727449149,5,0,,,,,A
+87,high_balance_flag,High Balance Loan Indicator,str,True,0.0,2,0,,,,,N
+88,arm_initial_fixed_rate_period_5_yr_indicator,ARM Initial Fixed-Rate Period  ≤ 5 YR Indicator,str,False,100.0,0,0,,,,,
+89,arm_product_type,ARM Product Type,str,False,100.0,0,0,,,,,
+90,initial_fixed_rate_period,Initial Fixed-Rate Period,int,False,100.0,0,0,,,,,
+91,interest_rate_adjustment_frequency,Interest Rate Adjustment Frequency,int,False,100.0,0,0,,,,,
+92,next_interest_rate_adjustment_date,Next Interest Rate Adjustment Date,date_mmyyyy,False,100.0,0,0,,,,,
+93,next_payment_change_date,Next Payment Change Date,date_mmyyyy,False,100.0,0,0,,,,,
+94,index,Index,str,False,100.0,0,0,,,,,
+95,arm_cap_structure,ARM Cap Structure,str,False,100.0,0,0,,,,,
+96,initial_interest_rate_cap_up_percent,Initial Interest Rate Cap Up Percent,float,False,100.0,0,0,,,,,
+97,periodic_interest_rate_cap_up_percent,Periodic Interest Rate Cap Up Percent,float,False,100.0,0,0,,,,,
+98,lifetime_interest_rate_cap_up_percent,Lifetime Interest Rate Cap Up Percent,float,False,100.0,0,0,,,,,
+99,mortgage_margin,Mortgage Margin,float,False,100.0,0,0,,,,,
+100,arm_balloon_indicator,ARM Balloon Indicator,str,False,100.0,0,0,,,,,
+101,arm_plan_number,ARM Plan Number,int,False,100.0,0,0,,,,,
+102,borrower_assistance_plan,Borrower Assistance Plan,str,True,64.91649977573258,5,0,,,,,7
+103,hltv_refi_flag,High Loan to Value (HLTV) Refinance Option Indicator,str,True,0.0,1,0,,,,,N
+104,deal_name,Deal Name,str,False,100.0,0,0,,,,,
+105,repurchase_make_whole_flag,Repurchase Make Whole Proceeds Flag,str,True,98.58798742280807,2,0,,,,,N
+106,alt_dlq_resolution,Alternative Delinquency Resolution,str,True,64.91649977573258,4,0,,,,,7
+107,alt_dlq_resolution_count,Alternative Delinquency  Resolution Count,int,True,99.32068785752215,5,0,1.0,1.0898507176804377,0.32006258588019354,5.0,1
+108,total_deferral_amount,Total Deferral Amount,float,True,99.34432427357463,5808,0,0.0,13228.829550333945,12366.791992556948,125973.73,1428.90
+109,payment_deferral_mod_event,Payment Deferral Modification Event Indicator,str,True,0.0,1,0,,,,,7
+110,interest_bearing_upb,Interest Bearing UPB,float,False,100.0,0,0,,,,,
+111,orig_classic_fico,Origination Classic FICO®,int,True,98.86182097502798,312,0,400.0,751.6260212848808,45.607564846110165,838.0,716
+112,issuance_classic_fico,Issuance Classic FICO®,int,False,100.0,0,0,,,,,
+113,current_classic_fico,Current Classic FICO®,int,False,100.0,0,0,,,,,

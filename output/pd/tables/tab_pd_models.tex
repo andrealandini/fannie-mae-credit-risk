@@ -1,0 +1,24 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & AUC & Gini & KS & Brier ($\times$100) & Log-loss & Pred/Obs \\
+\midrule
+\multicolumn{7}{l}{\emph{Validation (2015--17)}} \\
+Cohort baseline & 0.7188 & 0.438 & 0.338 & 1.933 & 0.0922 & 1.04 \\
+Logistic regression & 0.7442 & 0.488 & 0.376 & 1.939 & 0.0915 & 1.01 \\
+Random forest & 0.7553 & 0.511 & 0.396 & 1.931 & 0.0938 & 0.55 \\
+HistGradientBoosting & 0.7508 & 0.502 & 0.387 & 1.949 & 0.1010 & 0.33 \\
+LightGBM & 0.7394 & 0.479 & 0.370 & 1.954 & 0.1059 & 0.33 \\
+XGBoost & 0.7525 & 0.505 & 0.383 & 1.946 & 0.0991 & 0.38 \\
+\multicolumn{7}{l}{\emph{Test (2018--20)}} \\
+Cohort baseline & 0.7036 & 0.407 & 0.314 & 3.262 & 0.1430 & 0.69 \\
+Logistic regression & 0.7396 & 0.479 & 0.369 & 3.234 & 0.1388 & 0.80 \\
+Random forest & 0.7471 & 0.494 & 0.370 & 3.251 & 0.1440 & 0.50 \\
+HistGradientBoosting & 0.7390 & 0.478 & 0.353 & 3.292 & 0.1561 & 0.34 \\
+LightGBM & 0.7329 & 0.466 & 0.351 & 3.297 & 0.1595 & 0.34 \\
+XGBoost & 0.7417 & 0.483 & 0.365 & 3.270 & 0.1499 & 0.41 \\
+Discrete-time hazard logit (60m cum.) & 0.7374 & 0.475 & 0.356 & 3.234 & 0.1377 & 1.00 \\
+\multicolumn{7}{l}{\emph{Test, after isotonic calibration on validation}} \\
+Logistic regression & 0.7388 & 0.478 & 0.364 & 3.233 & 0.1384 & 0.75 \\
+Random forest & 0.7456 & 0.491 & 0.367 & 3.217 & 0.1367 & 0.85 \\
+\bottomrule
+\end{tabular}

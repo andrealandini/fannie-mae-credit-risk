@@ -1,0 +1,7 @@
+{
+  "sample_mb_per_file": 64,
+  "loans": 624981,
+  "defaults": 15886,
+  "default_rate_pct": 2.542,
+  "runtime_s": 663.9
+}

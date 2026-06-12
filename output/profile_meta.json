@@ -1,0 +1,23 @@
+{
+  "sample_mb_per_file": 64,
+  "n_files": 104,
+  "rows_sampled": 24593407,
+  "loans_sampled": 624981,
+  "sample_share_pct": 0.74,
+  "est_total_loans_m": 57.4,
+  "mean_obs_per_loan": 39.4,
+  "quality_checks": {
+    "non_sf_fields_all_empty": true,
+    "numeric_parse_failures": 0,
+    "curr_upb_zero_share_age_le5": 0.5443,
+    "dup_loan_period": 0
+  },
+  "outcome_shares_pct": {
+    "prepaid": 54.1,
+    "active": 44.44,
+    "credit_event": 1.06,
+    "reperforming_sale": 0.22,
+    "repurchased": 0.18
+  },
+  "runtime_s": 1083.9
+}

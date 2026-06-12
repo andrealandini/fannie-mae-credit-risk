@@ -1,0 +1,123 @@
+\begin{longtable}{rlllrrl}
+\caption{Profile of all 113 raw fields, measured on the pooled sample. \emph{Miss.} is the share of empty values across sampled loan-months; \emph{Dist.} the number of distinct values observed. Fields marked $\dagger$ are not disclosed in the SF Loan Performance dataset and are 100\% empty placeholder columns. For numeric and date fields the range column shows observed min--max, otherwise an example value.}\label{tab:schema}\\
+\toprule
+\# & Column & Field name & Type & Miss.\,\% & Dist. & Range / example \\
+\midrule\endfirsthead
+\toprule
+\# & Column & Field name & Type & Miss.\,\% & Dist. & Range / example \\
+\midrule\endhead
+\bottomrule\endfoot
+1 & \texttt{reference\_pool\_id}$\dagger$ & Reference Pool ID & str & 100 & -- & -- \\
+2 & \texttt{loan\_id} & Loan Identifier & str & 0.0 & >20000 & \texttt{100007365142} \\
+3 & \texttt{report\_period} & Monthly Reporting Period & date & 0.0 & 312 & 2000-01 -- 2025-12 \\
+4 & \texttt{channel} & Channel & str & 0.0 & 3 & \texttt{R} \\
+5 & \texttt{seller\_name} & Seller Name & str & 0.0 & 193 & \texttt{Jpmorgan Chase Bank, N} \\
+6 & \texttt{servicer\_name} & Servicer Name & str & 4.1 & 181 & \texttt{Jpmorgan Chase Bank, N} \\
+7 & \texttt{master\_servicer}$\dagger$ & Master Servicer & str & 100 & -- & -- \\
+8 & \texttt{orig\_rate} & Original Interest Rate & float & 0.0 & 3235 & 1.62 -- 11.00 \\
+9 & \texttt{curr\_rate} & Current Interest Rate & float & 1.4 & 3239 & 1.62 -- 11.00 \\
+10 & \texttt{orig\_upb} & Original UPB & float & 0.0 & 1227 & 6,000.00 -- 2,180,000.00 \\
+11 & \texttt{upb\_at\_issuance}$\dagger$ & UPB at Issuance & float & 100 & -- & -- \\
+12 & \texttt{curr\_upb} & Current Actual UPB & float & 0.0 & >20000 & 0.00 -- 2,180,000.00 \\
+13 & \texttt{orig\_term} & Original Loan Term & int & 0.0 & 196 & 60 -- 360 \\
+14 & \texttt{orig\_date} & Origination Date & date & 0.0 & 322 & 1999-01 -- 2025-10 \\
+15 & \texttt{first\_payment\_date} & First Payment Date & date & 0.0 & 323 & 1999-02 -- 2025-12 \\
+16 & \texttt{loan\_age} & Loan Age & int & 1.4 & 324 & -1 -- 322 \\
+17 & \texttt{rem\_months\_legal\_maturity} & Remaining Months to Legal Maturity & int & 1.4 & 486 & 0 -- 485 \\
+18 & \texttt{rem\_months\_maturity} & Remaining Months To Maturity & int & 3.3 & 395 & 0 -- 480 \\
+19 & \texttt{maturity\_date} & Maturity Date & date & 1.4 & 692 & 2002-10 -- 2066-01 \\
+20 & \texttt{oltv} & Original Loan to Value Ratio (LTV) & int & 0.0 & 95 & 3 -- 97 \\
+21 & \texttt{ocltv} & Original Combined Loan to Value Ratio (C\dots & int & 1.3 & 112 & 3 -- 139 \\
+22 & \texttt{num\_borrowers} & Number of Borrowers & int & 0.0 & 8 & 1 -- 8 \\
+23 & \texttt{dti} & Debt-To-Income (DTI) & int & 1.3 & 65 & 0 -- 64 \\
+24 & \texttt{borrower\_credit\_score} & Borrower Credit Score at Origination & int & 0.4 & 379 & 364 -- 842 \\
+25 & \texttt{coborrower\_credit\_score} & Co-Borrower Credit Score at Origination & int & 52.9 & 353 & 387 -- 840 \\
+26 & \texttt{first\_time\_buyer} & First Time Home Buyer Indicator & str & 0.1 & 2 & \texttt{N} \\
+27 & \texttt{loan\_purpose} & Loan Purpose & str & 0.0 & 4 & \texttt{R} \\
+28 & \texttt{property\_type} & Property Type & str & 0.0 & 5 & \texttt{SF} \\
+29 & \texttt{num\_units} & Number of Units & int & 0.0 & 4 & 1 -- 4 \\
+30 & \texttt{occupancy} & Occupancy Status & str & 0.0 & 3 & \texttt{P} \\
+31 & \texttt{state} & Property State & str & 0.0 & 54 & \texttt{PA} \\
+32 & \texttt{msa} & Metropolitan Statistical Area (MSA) or M\dots & str & 0.0 & 461 & \texttt{00000} \\
+33 & \texttt{zip3} & Zip Code Short & str & 0.0 & 905 & \texttt{173} \\
+34 & \texttt{mi\_pct} & Mortgage Insurance Percentage & float & 76.4 & 29 & 5.00 -- 50.00 \\
+35 & \texttt{amort\_type} & Amortization Type & str & 0.0 & 1 & \texttt{FRM} \\
+36 & \texttt{ppmt\_penalty} & Prepayment Penalty Indicator & str & 0.0 & 1 & \texttt{N} \\
+37 & \texttt{io\_indicator} & Interest Only Loan Indicator & str & 11.4 & 1 & \texttt{N} \\
+38 & \texttt{io\_first\_pi\_date} & Interest Only First Principal And Intere\dots & date & 100 & -- & -- \\
+39 & \texttt{months\_to\_amortization} & Months to Amortization & int & 100 & -- & -- \\
+40 & \texttt{dlq\_status} & Current Loan Delinquency Status & str & 0.0 & 101 & \texttt{00} \\
+41 & \texttt{payment\_history} & Loan Payment History & str & 65.3 & >20000 & \texttt{0000000000000000000000} \\
+42 & \texttt{mod\_flag} & Modification Flag & str & 1.4 & 2 & \texttt{N} \\
+43 & \texttt{mi\_cancel\_flag}$\dagger$ & Mortgage Insurance Cancellation Indicator & str & 100 & -- & -- \\
+44 & \texttt{zb\_code} & Zero Balance Code & str & 98.6 & 7 & \texttt{01} \\
+45 & \texttt{zb\_date} & Zero Balance Effective Date & date & 98.6 & 311 & 2000-02 -- 2025-12 \\
+46 & \texttt{upb\_at\_removal} & UPB at the Time of Removal & float & 98.6 & >20000 & 0.00 -- 1,465,790.64 \\
+47 & \texttt{repurchase\_date}$\dagger$ & Repurchase Date & date & 100 & -- & -- \\
+48 & \texttt{sched\_principal}$\dagger$ & Scheduled Principal Current & float & 100 & -- & -- \\
+49 & \texttt{total\_principal} & Total Principal Current & float & 66.5 & >20000 & -437,554.51 -- 1,465,790.64 \\
+50 & \texttt{unsched\_principal}$\dagger$ & Unscheduled Principal Current & float & 100 & -- & -- \\
+51 & \texttt{last\_paid\_installment\_date} & Last Paid Installment Date & date & 99.9 & 307 & 2000-01 -- 2025-10 \\
+52 & \texttt{foreclosure\_date} & Foreclosure Date & date & 99.9 & 302 & 2000-09 -- 2025-12 \\
+53 & \texttt{disposition\_date} & Disposition Date & date & 99.9 & 294 & 2001-02 -- 2025-11 \\
+54 & \texttt{foreclosure\_costs} & Foreclosure Costs & float & 99.9 & 6342 & 0.00 -- 135,738.44 \\
+55 & \texttt{preservation\_costs} & Property Preservation and Repair Costs & float & 99.9 & 4082 & 0.00 -- 481,032.67 \\
+56 & \texttt{asset\_recovery\_costs} & Asset Recovery Costs & float & 99.9 & 1234 & 0.00 -- 47,100.00 \\
+57 & \texttt{misc\_holding\_costs} & Miscellaneous Holding Expenses and Credits & float & 99.9 & 5829 & -47,269.40 -- 86,001.78 \\
+58 & \texttt{holding\_taxes} & Associated Taxes for Holding Property & float & 99.9 & 5622 & 0.00 -- 140,449.32 \\
+59 & \texttt{net\_sales\_proceeds} & Net Sales Proceeds & float & 99.9 & 6336 & 0.00 -- 1,281,303.18 \\
+60 & \texttt{credit\_enhancement\_proceeds} & Credit Enhancement Proceeds & float & 99.9 & 1815 & 0.00 -- 478,565.23 \\
+61 & \texttt{repurchase\_make\_whole\_proceeds} & Repurchase Make Whole Proceeds & float & 99.9 & 426 & 0.00 -- 627,698.60 \\
+62 & \texttt{other\_foreclosure\_proceeds} & Other Foreclosure Proceeds & float & 99.9 & 3496 & 0.00 -- 377,802.92 \\
+63 & \texttt{non\_interest\_bearing\_upb} & Modification-Related Non-Interest Bearin\dots & float & 98.2 & 1769 & 0.00 -- 255,571.64 \\
+64 & \texttt{principal\_forgiveness} & Principal Forgiveness Amount & float & 98.9 & 1 & 0.00 -- 0.00 \\
+65 & \texttt{original\_list\_start\_date}$\dagger$ & Original List Start Date & date & 100 & -- & -- \\
+66 & \texttt{original\_list\_price}$\dagger$ & Original List Price & float & 100 & -- & -- \\
+67 & \texttt{current\_list\_start\_date}$\dagger$ & Current List Start Date & date & 100 & -- & -- \\
+68 & \texttt{current\_list\_price}$\dagger$ & Current List Price & float & 100 & -- & -- \\
+69 & \texttt{borrower\_credit\_score\_at\_issuance}$\dagger$ & Borrower Credit Score At Issuance & int & 100 & -- & -- \\
+70 & \texttt{co\_borrower\_credit\_score\_at\_issuance}$\dagger$ & Co-Borrower Credit Score At Issuance & int & 100 & -- & -- \\
+71 & \texttt{borrower\_credit\_score\_current}$\dagger$ & Borrower Credit Score Current & int & 100 & -- & -- \\
+72 & \texttt{co\_borrower\_credit\_score\_current}$\dagger$ & Co-Borrower Credit Score Current & int & 100 & -- & -- \\
+73 & \texttt{mi\_type} & Mortgage Insurance Type & str & 76.4 & 3 & \texttt{1} \\
+74 & \texttt{servicing\_activity} & Servicing Activity Indicator & str & 1.4 & 2 & \texttt{N} \\
+75 & \texttt{current\_period\_modification\_loss\_amount}$\dagger$ & Current Period Modification Loss Amount & float & 100 & -- & -- \\
+76 & \texttt{cumulative\_modification\_loss\_amount}$\dagger$ & Cumulative Modification Loss Amount & float & 100 & -- & -- \\
+77 & \texttt{current\_period\_credit\_event\_net\_gain\_or\_loss}$\dagger$ & Current Period Credit Event Net Gain or \dots & float & 100 & -- & -- \\
+78 & \texttt{cum\_credit\_event\_net\_loss}$\dagger$ & Cumulative Credit Event Net Gain or Loss & float & 100 & -- & -- \\
+79 & \texttt{special\_program} & Special Eligibility Program & str & 0.0 & 4 & \texttt{7} \\
+80 & \texttt{foreclosure\_writeoff} & Foreclosure Principal Write-off Amount & float & 98.9 & 8 & 0.00 -- 111,296.51 \\
+81 & \texttt{relocation\_flag} & Relocation Mortgage Indicator & str & 0.0 & 2 & \texttt{N} \\
+82 & \texttt{zero\_balance\_code\_change\_date}$\dagger$ & Zero Balance Code Change Date & date & 100 & -- & -- \\
+83 & \texttt{loan\_holdback\_indicator}$\dagger$ & Loan Holdback Indicator & str & 100 & -- & -- \\
+84 & \texttt{loan\_holdback\_effective\_date}$\dagger$ & Loan Holdback Effective Date & date & 100 & -- & -- \\
+85 & \texttt{delinquent\_accrued\_interest}$\dagger$ & Delinquent Accrued Interest & float & 100 & -- & -- \\
+86 & \texttt{valuation\_method} & Property Valuation Method & str & 68.6 & 5 & \texttt{A} \\
+87 & \texttt{high\_balance\_flag} & High Balance Loan Indicator & str & 0.0 & 2 & \texttt{N} \\
+88 & \texttt{arm\_initial\_fixed\_rate\_period\_5\_yr\_indicator}$\dagger$ & ARM Initial Fixed-Rate Period  ≤ 5 YR In\dots & str & 100 & -- & -- \\
+89 & \texttt{arm\_product\_type}$\dagger$ & ARM Product Type & str & 100 & -- & -- \\
+90 & \texttt{initial\_fixed\_rate\_period}$\dagger$ & Initial Fixed-Rate Period & int & 100 & -- & -- \\
+91 & \texttt{interest\_rate\_adjustment\_frequency}$\dagger$ & Interest Rate Adjustment Frequency & int & 100 & -- & -- \\
+92 & \texttt{next\_interest\_rate\_adjustment\_date}$\dagger$ & Next Interest Rate Adjustment Date & date & 100 & -- & -- \\
+93 & \texttt{next\_payment\_change\_date}$\dagger$ & Next Payment Change Date & date & 100 & -- & -- \\
+94 & \texttt{index}$\dagger$ & Index & str & 100 & -- & -- \\
+95 & \texttt{arm\_cap\_structure}$\dagger$ & ARM Cap Structure & str & 100 & -- & -- \\
+96 & \texttt{initial\_interest\_rate\_cap\_up\_percent}$\dagger$ & Initial Interest Rate Cap Up Percent & float & 100 & -- & -- \\
+97 & \texttt{periodic\_interest\_rate\_cap\_up\_percent}$\dagger$ & Periodic Interest Rate Cap Up Percent & float & 100 & -- & -- \\
+98 & \texttt{lifetime\_interest\_rate\_cap\_up\_percent}$\dagger$ & Lifetime Interest Rate Cap Up Percent & float & 100 & -- & -- \\
+99 & \texttt{mortgage\_margin}$\dagger$ & Mortgage Margin & float & 100 & -- & -- \\
+100 & \texttt{arm\_balloon\_indicator}$\dagger$ & ARM Balloon Indicator & str & 100 & -- & -- \\
+101 & \texttt{arm\_plan\_number}$\dagger$ & ARM Plan Number & int & 100 & -- & -- \\
+102 & \texttt{borrower\_assistance\_plan} & Borrower Assistance Plan & str & 64.9 & 5 & \texttt{7} \\
+103 & \texttt{hltv\_refi\_flag} & High Loan to Value (HLTV) Refinance Opti\dots & str & 0.0 & 1 & \texttt{N} \\
+104 & \texttt{deal\_name}$\dagger$ & Deal Name & str & 100 & -- & -- \\
+105 & \texttt{repurchase\_make\_whole\_flag} & Repurchase Make Whole Proceeds Flag & str & 98.6 & 2 & \texttt{N} \\
+106 & \texttt{alt\_dlq\_resolution} & Alternative Delinquency Resolution & str & 64.9 & 4 & \texttt{7} \\
+107 & \texttt{alt\_dlq\_resolution\_count} & Alternative Delinquency  Resolution Count & int & 99.3 & 5 & 1 -- 5 \\
+108 & \texttt{total\_deferral\_amount} & Total Deferral Amount & float & 99.3 & 5808 & 0.00 -- 125,973.73 \\
+109 & \texttt{payment\_deferral\_mod\_event} & Payment Deferral Modification Event Indi\dots & str & 0.0 & 1 & \texttt{7} \\
+110 & \texttt{interest\_bearing\_upb}$\dagger$ & Interest Bearing UPB & float & 100 & -- & -- \\
+111 & \texttt{orig\_classic\_fico} & Origination Classic FICO® & int & 98.9 & 312 & 400 -- 838 \\
+112 & \texttt{issuance\_classic\_fico}$\dagger$ & Issuance Classic FICO® & int & 100 & -- & -- \\
+113 & \texttt{current\_classic\_fico}$\dagger$ & Current Classic FICO® & int & 100 & -- & -- \\
+\end{longtable}
